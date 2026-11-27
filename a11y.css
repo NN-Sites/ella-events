@@ -55,3 +55,4 @@ html.a11y-contrast .card:not(.card-cta)>div{background:rgba(0,0,0,.9)}
 .statement p{margin-bottom:12px}
 html.a11y-font .script, html.a11y-font :is(.lead,.slogan,.seal span){font-family:Arial,sans-serif!important}
 .a11y-panel h2{color:#14213d!important;outline:0!important}
+html.a11y-contrast .credit .who{color:#ffe600;border-color:#ffe600;background:#000}
